@@ -6,4 +6,4 @@
 
 ## Git Naming Convention
 * Branches must contain the Project Type/ID
-   * For example feature/5
+   * For example `feature/5`
